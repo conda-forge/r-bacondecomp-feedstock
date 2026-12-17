@@ -3,7 +3,7 @@
 
 package:
   name: r-bacondecomp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f53a8477c8abc003750476e8ff42f225dce3e56a6a6f2658f97da35ee1baa6e9
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
